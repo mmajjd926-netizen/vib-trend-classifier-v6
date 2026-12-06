@@ -18,9 +18,7 @@ def f(t,v):
   if g>=e and d>=1.1 and p-u[k-1]>=.7:
    h=[j for j in range(m) if y[j]>=u[k]]
    l=len(h)
-   a=h[0]
-   c=h[-1]
-   if(l>=m//8 or c-a<2*l)and(h[-3]-h[2]>=l-4 or d>=2 and(d>=2.6 or l<15 or t[c]-t[a]<14 or c<m-1)):
+   if(l>=m//8 or h[-1]-h[0]<2*l)and(h[-3]-h[2]>=l-4 or d>=2 and(d>=2.6 or l<15 or t[h[-1]]-t[h[0]]<14 or h[-1]<m-1)):
     e=g
     r=h
  t=[t[i] for i in r]
@@ -53,7 +51,7 @@ def f(t,v):
  u,o=v,None
  if g>=4*s(w)[1]and sum(abs(k-z)<.25*g for k in v)<=.14*n and sum(b[k]!=b[k-1]for k in range(1,n))>2 and min(i,h-i,j,n-h-j)>=3:
   u,o=w,d
- b=[k for k in range(1,n) if e[k]>5 and t[e[k]-1]-t[0]>=10 and m-e[k]>6 and t[-1]-t[e[k]-1]>=14]
+ b=[k for k in range(1,n-1) if e[k]>5 and t[e[k]-1]-t[0]>=10 and m-e[k]>6 and t[-1]-t[e[k]-1]>=14]
  if b:
   l=b[0]
   d=b[-1]
