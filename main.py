@@ -78,7 +78,7 @@ def f(t,v):
     b,h=s(u[:k])
     z=u[k:j+1]
     g=q(z,.75)
-    if not((r[e[k]]-r[e[k]-1]>1 or x[k]-x[k-1]>=4)and x[j]-x[k]<=3 and z[0]-z[-1]>.15)and q(u[:k]+u[j+1:],.94)<b+.5*(g-b)and min(g,w[p])-b>=3*h and q(u[(j+1+n)//2:])-b<=min(.33,.45*(g-b)):
+    if not((r[e[k]]-r[e[k]-1]>1 or x[k]-x[k-1]>=4)and x[j]-x[k]<=3 and z[0]-z[-1]>.15)and min(g,w[p])-b>=3*h and q(u[(j+1+n)//2:])-b<=min(.33,.45*(g-b))and q(u[:k]+u[j+1:],.94)<b+.5*(g-b):
      return'spike_recovery',_(k,b+h)
   def h(a):
    m=sum(a)/n
@@ -87,16 +87,17 @@ def f(t,v):
    b=c=e=f=0
    k=g=(0,l)
    for p in range(n-1,l-1,-1):
+    u=x[p]
     b+=a[p]
-    c+=x[p]
-    e+=x[p]*x[p]
-    f+=x[p]*a[p]
+    c+=u
+    e+=u*u
+    f+=u*a[p]
     if p<=d:
      o=n-p
      if b>0:
       k=min(k,(-b*b*n/(p*o)/z,p))
-     i=f-x[p]*b
-     j=e-2*x[p]*c+o*x[p]*x[p]-(c-o*x[p])**2/n
+     i=f-u*b
+     j=e-2*u*c+o*u*u-(c-o*u)**2/n
      if i>0 and j>0:
       g=min(g,(-i*i/j/z,p))
    return k,g
