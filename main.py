@@ -131,7 +131,7 @@ def f(t,v):
    k=k[1]
    a=q(u[:k])
    return'step_stable',_(k,a+max(1.5*h,.15*(q(u[k:])-a)))
- d=v[:-5]or v[:-1]
+ d=v[:-5]or v
  b,h=(o,s(u)[1])if o!=None else s(d)
  j=0
  while j<6 and y[c[-1-j]]>=b+2.6*h:
